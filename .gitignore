@@ -5,3 +5,4 @@ __tgcache__/
 *.zip
 tests/_bin/
 tests/tests/tools/golden_rust/target/
+modules/

@@ -4,8 +4,18 @@
   "summary": "RE2-syntax regular expressions with linear-time matching (Pike VM, lazy DFA): captures, find all, replace, split, text and bytes modes, Unicode classes.",
   "domain": "text",
   "use_when": "Use it for safe regex matching on untrusted input; no backreferences or lookaround are supported.",
-  "keywords": ["regex", "regexp", "re2", "pattern", "match", "replace", "split", "captures", "unicode"],
-  "latest": "v0.2.1",
+  "keywords": [
+    "regex",
+    "regexp",
+    "re2",
+    "pattern",
+    "match",
+    "replace",
+    "split",
+    "captures",
+    "unicode"
+  ],
+  "latest": "v0.2.2",
   "versions": {
     "v0.2.0": {
       "url": "https://github.com/conkiubebong/tigr_regex/releases/download/v0.2.0/tigr_regex-v0.2.0.zip",
@@ -17,6 +27,12 @@
       "url": "https://github.com/conkiubebong/tigr_regex/releases/download/v0.2.1/tigr_regex-v0.2.1.zip",
       "sha256": "9a45bc3649f6162f90d40590a19b104b99c0d6d5d32c6e9ca11bd5feefc0f3de",
       "date": "2026-12-15",
+      "dependencies": {}
+    },
+    "v0.2.2": {
+      "url": "https://github.com/conkiubebong/tigr_regex/releases/download/v0.2.2/tigr_regex-v0.2.2.zip",
+      "sha256": "c6b1612871f6a80d12be516a2700052212fd8fe6df7b317563d9bcef415fbce9",
+      "date": "2026-12-24",
       "dependencies": {}
     }
   },
